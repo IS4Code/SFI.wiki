@@ -53,3 +53,4 @@ When an XML name is encountered (the name of an element or attribute), it is fir
   analyzer_x003A_stream-factory_x003A_triple-size-estimate="32"
   xmlns="https://sfi.is4.site/config" />
 ```
+Doing this however decreases readability and is not needed, when it can be written using the nested syntax.
