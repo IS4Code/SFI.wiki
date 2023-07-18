@@ -149,6 +149,12 @@ Additional arguments given to the application must be passed as options before t
 <td>id</td>
 <td>Loads a <a href="Plugins">plugin</a> with a particular identifier.</td>
 </tr>
+<tr>
+<th><code>C</code></th>
+<th><code>config</code></th>
+<td>file</td>
+<td>Load additional <a href="Configuration_XML">configuration</a> from a file.</td>
+</tr>
 </table>
 
 ### Examples
