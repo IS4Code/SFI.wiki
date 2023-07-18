@@ -141,13 +141,13 @@ Additional arguments given to the application must be passed as options before t
 <th><code>s</code></th>
 <th><code>sparql-query</code></th>
 <td>file</td>
-<td>The given file is executed as a [SPARQL](SPARQL) query, in case of <code>describe</code> for selecting files, or in case of <code>search</code> to query for information from the description.</td>
+<td>The given file is executed as a <a href="SPARQL">SPARQL</a> query, in case of <code>describe</code> for selecting files, or in case of <code>search</code> to query for information from the description.</td>
 </tr>
 <tr>
 <th><code>p</code></th>
 <th><code>plugin</code></th>
 <td>id</td>
-<td>Loads a [plugin](Plugins) with a particular identifier.</td>
+<td>Loads a <a href="Plugins">plugin</a> with a particular identifier.</td>
 </tr>
 </table>
 
