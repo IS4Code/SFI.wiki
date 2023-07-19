@@ -11,7 +11,9 @@ The evaluation of a query in this mode may also stop the process prematurely if 
 *   The query uses `ASK`, and its result is determined to be `true`.
 *   The query uses `LIMIT`, and the number of results exceeds the limit. The process will be stopped in this case only if there are no other queries that may yet produce results, such as queries without `LIMIT`.
 
-#### An example ASK query determining the presence of a PNG image
+### Examples
+
+#### Presence of a PNG image
 
 ```sparql
 PREFIX schema: <http://schema.org/>
@@ -21,7 +23,7 @@ ASK WHERE {
 }
 ```
 
-#### An example SEARCH query that retrieves the names of image files and their dimensions
+#### Names of image files and their dimensions
 
 ```sparql
 PREFIX nfo: <http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#>
@@ -48,7 +50,9 @@ In the `describe` mode, the `--sparql-query` option should point to a `SELECT` q
 
 The name of the file can be determined by assigning the `?path_format` variable in the query, which has the default value `"${name`${extension}"}. Other properties related to the file may be substituted in `?path_format`, including `${media_type}` or `${size}`.
 
-#### An example query that matches all entities; extracting them to the ”extracted” folder according to their name and extension
+### Examples
+
+#### Match all entities and extract them according to their name and extension
 
 ```sparql
 SELECT ?node ?path_format
@@ -58,7 +62,7 @@ WHERE {
 }
 ```
 
-#### An example query that matches all 256x256 images
+#### Matches all 256x256 images
 
 ```sparql
 PREFIX nfo: <http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#>
