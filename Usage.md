@@ -56,7 +56,7 @@ Only available on the Windows distributions. When this path is encountered, a fi
 
 ### Options
 
-Additional arguments given to the application must be passed as options before the input files, beginning with `-` for the short form or `--` for the long form. The options may also be provided equivalently through a [configuration XML file](Configuration_XML).
+Additional arguments given to the application must be passed as options before the input files, beginning with `-` for the short form or `--` for the long form. The options may also be provided equivalently through a [configuration XML file](Configuration-XML).
 
 <table>
 <tr>
@@ -153,7 +153,7 @@ Additional arguments given to the application must be passed as options before t
 <th><code>C</code></th>
 <th><code>config</code></th>
 <td>file</td>
-<td>Load additional <a href="Configuration_XML">configuration</a> from a file.</td>
+<td>Load additional <a href="Configuration-XML">configuration</a> from a file.</td>
 </tr>
 </table>
 
