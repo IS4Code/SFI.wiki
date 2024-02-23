@@ -56,6 +56,10 @@ Attempts to load the data from the clipboard or store it there, if used as the o
 
 Only available on the Windows distributions. When this path is encountered, a file dialog is opened to choose the file to load or save into.
 
+#### `/dev/folderpicker`
+
+Only available on the Windows distributions. When this path is encountered, a folder dialog is opened to choose the folder to load as the input.
+
 ### Options
 
 Additional arguments given to the application must be passed as options before the input files, beginning with `-` for the short form or `--` for the long form. The options may also be provided equivalently through a [configuration XML file](Configuration-XML).
@@ -130,8 +134,8 @@ Additional arguments given to the application must be passed as options before t
 <tr>
 <th><code>b</code></th>
 <th><code>buffered</code></th>
-<td></td>
-<td>Buffer the RDF triples in memory before writing them to the output all at once.</td>
+<td>one of <code>none</code> (<code>0</code>), <code>temporary</code> (<code>1</code>), or <code>full</code> (<code>2</code>)</td>
+<td>Sets the level of graph buffering of data.</td>
 </tr>
 <tr>
 <th><code>r</code></th>
