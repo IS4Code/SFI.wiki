@@ -134,7 +134,7 @@ Additional arguments given to the application must be passed as options before t
 <tr>
 <th><code>b</code></th>
 <th><code>buffered</code></th>
-<td>one of <code>none</code> (<code>0</code>), <code>temporary</code> (<code>1</code>), or _(default if unspecified)_ <code>full</code> (<code>2</code>)</td>
+<td>one of <code>none</code> (<code>0</code>), <code>temporary</code> (<code>1</code>), or <i>(default if unspecified)</i> <code>full</code> (<code>2</code>)</td>
 <td>Sets the level of graph buffering of data. With <code>full</code>, all triples are buffered in a single graph before written out. With <code>temporary</code> (default), triples are temporarily buffered in an intermediate graph.</td>
 </tr>
 <tr>
