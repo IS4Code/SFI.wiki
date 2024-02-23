@@ -1,5 +1,7 @@
 Alongside normal command-line options, it is possible to pass options via XML in an equivalent way. The options are loaded from the file `sfi-config.xml` or via the `--options` parameter.
 
+Any sequence of command-line options can be converted to this format by using the `options` mode, with the exception of the input/output files and the mode itself, which cannot be expressed using this format.
+
 ### Structure
 
 The root of the document is the `<options>` element, located in the `https://sfi.is4.site/config` namespace:
@@ -53,4 +55,4 @@ When an XML name is encountered (the name of an element or attribute), it is fir
   analyzer_x003A_stream-factory_x003A_triple-size-estimate="32"
   xmlns="https://sfi.is4.site/config" />
 ```
-Doing this however decreases readability and is not needed, when it can be written using the nested syntax.
+Doing this however decreases readability and is not needed when it can be written using the nested syntax. It is however necessary if the component name contains wildcards (`?` and `*`) or if the element would start on `xml` (reserved, case-insensitive).
