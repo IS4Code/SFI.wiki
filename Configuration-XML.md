@@ -23,6 +23,7 @@ Options with a particular value may also be specified as an attribute:
   <!-- also same as -​-root "urn:uuid:" -->
 </options>
 ```
+However options which may be repeated (such as `--include` or `--exclude`) should not be written as attributes because it may change their order and result in different interpretation.
 
 Options without a value must be specified as an empty element, and never as an attribute:
 ```xml
